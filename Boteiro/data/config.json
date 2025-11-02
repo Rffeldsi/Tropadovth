@@ -1,0 +1,27 @@
+{
+  "hashtag": "#tropadovth",
+  "hashtagLocked": true,
+  "bonusRoles": {
+    "1431281022267297863": {
+      "name": "Ficha 1",
+      "quantity": 1
+    },
+    "1431281152571998330": {
+      "name": "Ficha 2",
+      "quantity": 1
+    },
+    "1431281235736662238": {
+      "name": "Ficha 3",
+      "quantity": 1
+    },
+    "1431281920452329492": {
+      "name": "Ficha 4",
+      "quantity": 1
+    }
+  },
+  "roleAbbreviations": {},
+  "tagEnabled": false,
+  "serverTag": null,
+  "tagQuantity": 1,
+  "protectedChannelId": null
+}
